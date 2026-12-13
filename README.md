@@ -132,5 +132,19 @@ Reconnecting with SMB1 for workgroup listing.
         ---------            -------
         WORKGROUP            METASPLOITABLE
 ```
+Para finalizarmos algumas possíveis mitigações para estes problemas poderiam ser por exêmplo:
+
+**Eliminação de credenciais padrão e fracas:** Alterar usuários e senhas faceis ou simples (`msfadmin/msfadmin` e `admin/password`) por senhas fortes, longas e complexas.
+
+**Bloqueio de conta e Rate Limiting:** Implementar políticas de bloqueio temporário após múltiplas tentativas falhas de login para neutralizar ataques de força bruta e Password Spraying realizados com ferramentas como o Medusa.
+
+**Atualização de versão:** A versão atual do vsftpd possui vulnerabilidade conhecidas. Manter o serviço atualizado e adicionar o (MFA) Autenticação de multiplo fator.
+
+**Substituir por protocolos mais seguros:** Uitilizando por exemplo o **FTPS**.
+**Proteção contra força bruta no login:** Implementar CAPTCHA, atraso progressivo entre tentativas nos formulários.
+
+**Princípio do Menor Privilégio:** Restringir o acesso aos compartilhamentos administrativos para qualquer user do sistema, limitando permissões apenas aos usuários estritamente necessários.
+
+**Segmentação e Firewall:** Configurar Firewall para liberar apenas as portas estritamente necessárias e restringir o acesso administrativo (portas 22, 139, 445) a endereços IP apenas para IP/users confiáveis.
 
 Com o acesso validado nas três etapas do desafio (FTP, Web e SMB), finalizei todas as etapas propostas pelo desafio.
