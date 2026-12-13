@@ -95,7 +95,5 @@ Onde conseguimos com sucesso encontrar uma senha e login para entrarmos no siste
 
 Agora vamos iniciar a automação de tentativas em formulário web (DVWA)
 
-Primeiro fiz os dois arquivos de senhas e usuários como na tarefa anterior utilizando o comando echo, em seguida utilizei o comando no programa medusa para realizar a automação, e obtive o seguinte resultado:
-
-
+Primeiro fiz os dois arquivos de senhas e usuários como na tarefa anterior utilizando o comando echo, em seguida utilizei o comando no programa medusa para realizar a automação,
 
