@@ -1,7 +1,7 @@
 # Desafio de Cibersegurança — DIO em parceria com o banco Santander
 
 Segue os registros do meu passo a passo par a realização do Desafio, descrevendo o que realizei os meus erros, e no final com possiveis mitigações para estas brechas.
-Obs. Irei me referir a Virtual Machine metasploitable apenas como VM.
+Obs. Irei me referir a Virtual Machine metasploitable apenas como VM. Durante o processo instalei o kitty para usar como terminal, ocasionando a diferença de terminais entre as imagens.
 
 
 ## Reconhecimento e Varredura de Rede
